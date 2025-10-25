@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHAHID JAMAL | Web Developer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-bg {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+        .skill-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .nav-link:hover {
+            color: #4f46e5;
+        }
+        .timeline-item:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            left: 7px;
+            top: 24px;
+            height: 100%;
+            width: 2px;
+            background: #e5e7eb;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+    <!-- Header/Navigation -->
+    <header class="sticky top-0 z-50 bg-white shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-xl font-bold text-indigo-600">SHAHID JAMAL</div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#about" class="nav-link text-gray-600 hover:text-indigo-600 transition">About</a>
+                <a href="#skills" class="nav-link text-gray-600 hover:text-indigo-600 transition">Skills</a>
+                <a href="#education" class="nav-link text-gray-600 hover:text-indigo-600 transition">Education</a>
+                <a href="#experience" class="nav-link text-gray-600 hover:text-indigo-600 transition">Experience</a>
+                <a href="#contact" class="nav-link text-gray-600 hover:text-indigo-600 transition">Contact</a>
+            </nav>
+            <button class="md:hidden focus:outline-none">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-bg py-20 md:py-32">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Hi, I'm <span class="text-indigo-600">Shahid Jamal</span></h1>
+                <h2 class="text-xl md:text-2xl text-gray-600 mb-6">Programmer | Web Developer</h2>
+                <p class="text-gray-600 mb-8 max-w-lg">I build creative and responsive web applications with a focus on clean design and great user experiences.</p>
+                <a href="#contact" class="bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-3 rounded-lg font-medium transition inline-block">Get in Touch</a>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <div class="bg-white p-2 rounded-full shadow-xl">
+                    <img src="https://www.eschoolnews.com/files/2024/12/k-12-tech-innovation-news.jpeg" alt="Shahid Jamal" class="w-64 h-64 rounded-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12">About Me</h2>
+            <div class="max-w-3xl mx-auto text-center">
+                <p class="text-gray-600 mb-6">I am a BCA graduate passionate about building creative and responsive web applications from Tamil Nadu, India.</p>
+                <p class="text-gray-600 mb-6">I have a strong foundation in HTML, CSS, and JavaScript, with growing skills in modern frameworks. I enjoy designing clean, user-friendly interfaces and improving user experiences.</p>
+                <p class="text-gray-600 mb-8">I am eager to learn new technologies and stay updated with industry trends. My goal is to start a successful career as a web developer and contribute to impactful projects.</p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <div class="bg-gray-100 px-4 py-2 rounded-full flex items-center">
+                        <i data-feather="map-pin" class="mr-2 text-indigo-600"></i>
+                        <span>Tamil Nadu, India</span>
+                    </div>
+                    <div class="bg-gray-100 px-4 py-2 rounded-full flex items-center">
+                        <i data-feather="mail" class="mr-2 text-indigo-600"></i>
+                        <span>shahidjamal13258@gmail.com</span>
+                    </div>
+                    <div class="bg-gray-100 px-4 py-2 rounded-full flex items-center">
+                        <i data-feather="phone" class="mr-2 text-indigo-600"></i>
+                        <span>6384103958</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12">My Skills</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="skill-card bg-white p-8 rounded-xl shadow-md transition duration-300">
+                    <div class="text-indigo-600 mb-4">
+                        <i data-feather="code" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Frontend Development</h3>
+                    <p class="text-gray-600">HTML5, CSS3, JavaScript with focus on responsive design and accessibility.</p>
+                </div>
+                <div class="skill-card bg-white p-8 rounded-xl shadow-md transition duration-300">
+                    <div class="text-indigo-600 mb-4">
+                        <i data-feather="cpu" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Programming</h3>
+                    <p class="text-gray-600">Python, C++, C with strong problem-solving and algorithmic thinking.</p>
+                </div>
+                <div class="skill-card bg-white p-8 rounded-xl shadow-md transition duration-300">
+                    <div class="text-indigo-600 mb-4">
+                        <i data-feather="tool" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Tools</h3>
+                    <p class="text-gray-600">Git/GitHub, VS Code, Figma with experience in version control and collaborative development.</p>
+                </div>
+                <div class="skill-card bg-white p-8 rounded-xl shadow-md transition duration-300">
+                    <div class="text-indigo-600 mb-4">
+                        <i data-feather="globe" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Languages</h3>
+                    <p class="text-gray-600">English (Professional), Tamil (Native), Urdu (Fluent)</p>
+                </div>
+                <div class="skill-card bg-white p-8 rounded-xl shadow-md transition duration-300">
+                    <div class="text-indigo-600 mb-4">
+                        <i data-feather="award" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Strengths</h3>
+                    <p class="text-gray-600">Quick learner, detail-oriented, creative problem solver with strong communication skills.</p>
+                </div>
+                <div class="skill-card bg-white p-8 rounded-xl shadow-md transition duration-300">
+                    <div class="text-indigo-600 mb-4">
+                        <i data-feather="book" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Currently Learning</h3>
+                    <p class="text-gray-600">Modern JavaScript frameworks and advanced CSS techniques to enhance my development skills.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12">Education</h2>
+            <div class="max-w-3xl mx-auto">
+                <div class="relative pl-8 timeline-item">
+                    <div class="absolute left-0 top-0 w-4 h-4 rounded-full bg-indigo-600 border-4 border-indigo-100"></div>
+                    <div class="mb-10">
+                        <h3 class="text-xl font-semibold mb-1">Bachelor of Computer Application (BCA)</h3>
+                        <p class="text-gray-600 font-medium mb-2">Merit Haji Ismail Sahib Arts & Science College</p>
+                        <p class="text-gray-500 mb-2">06/2024 – Present | Pernambut, Vellore District</p>
+                        <p class="text-gray-600">Coursework includes computer programming, web development, and software concepts. Gained hands-on experience in coding, problem-solving, and developing web-based projects.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12">Professional Experience</h2>
+            <div class="max-w-3xl mx-auto">
+                <div class="bg-white p-8 rounded-xl shadow-md mb-8">
+                    <h3 class="text-xl font-semibold mb-2">Web Development Intern</h3>
+                    <p class="text-gray-600 font-medium mb-2">TIET</p>
+                    <p class="text-gray-500 mb-4">09/2025 – Present | Pernambut, Vellore District</p>
+                    <ul class="list-disc pl-5 text-gray-600 space-y-2">
+                        <li>Currently gaining practical experience in web development through a course at TIET</li>
+                        <li>Strengthening skills in HTML5, CSS3, and other frontend technologies</li>
+                        <li>Participating in team projects and collaborative coding sessions</li>
+                        <li>Learning industry best practices and modern development workflows</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-indigo-600 text-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12">Get In Touch</h2>
+            <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Contact Information</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i data-feather="mail" class="mr-4"></i>
+                            <span>shahidjamal13258@gmail.com</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i data-feather="phone" class="mr-4"></i>
+                            <span>+91 6384103958</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i data-feather="map-pin" class="mr-4"></i>
+                            <span>Tamil Nadu, India</span>
+                        </div>
+                    </div>
+                    <div class="mt-8">
+                        <h3 class="text-xl font-semibold mb-4">Connect With Me</h3>
+                        <div class="flex space-x-4">
+                            <a href="#" class="bg-white bg-opacity-10 hover:bg-opacity-20 p-3 rounded-full transition">
+                                <i data-feather="github"></i>
+                            </a>
+                            <a href="#" class="bg-white bg-opacity-10 hover:bg-opacity-20 p-3 rounded-full transition">
+                                <i data-feather="linkedin"></i>
+                            </a>
+                            <a href="#" class="bg-white bg-opacity-10 hover:bg-opacity-20 p-3 rounded-full transition">
+                                <i data-feather="twitter"></i>
+                            </a>
+                            <a href="#" class="bg-white bg-opacity-10 hover:bg-opacity-20 p-3 rounded-full transition">
+                                <i data-feather="instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <form class="space-y-4">
+                        <div>
+                            <label for="name" class="block mb-2">Your Name</label>
+                            <input type="text" id="name" class="w-full bg-indigo-700 bg-opacity-50 border border-indigo-400 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-white focus:border-transparent placeholder-indigo-200" placeholder="Enter your name">
+                        </div>
+                        <div>
+                            <label for="email" class="block mb-2">Your Email</label>
+                            <input type="email" id="email" class="w-full bg-indigo-700 bg-opacity-50 border border-indigo-400 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-white focus:border-transparent placeholder-indigo-200" placeholder="Enter your email">
+                        </div>
+                        <div>
+                            <label for="message" class="block mb-2">Your Message</label>
+                            <textarea id="message" rows="4" class="w-full bg-indigo-700 bg-opacity-50 border border-indigo-400 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-white focus:border-transparent placeholder-indigo-200" placeholder="Enter your message"></textarea>
+                        </div>
+                        <button type="submit" class="bg-white text-indigo-600 hover:bg-gray-100 px-6 py-3 rounded-lg font-medium transition">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-10">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <p>&copy; 2024 Shahid Jamal. All rights reserved.</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#" class="hover:text-indigo-400 transition">Privacy Policy</a>
+                    <a href="#" class="hover:text-indigo-400 transition">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.addEventListener('DOMContentLoaded', function() {
+            feather.replace();
+            
+            const menuButton = document.querySelector('header button');
+            const navLinks = document.querySelector('header nav');
+            
+            menuButton.addEventListener('click', function() {
+                navLinks.classList.toggle('hidden');
+                navLinks.classList.toggle('flex');
+                navLinks.classList.toggle('flex-col');
+                navLinks.classList.toggle('absolute');
+                navLinks.classList.toggle('top-16');
+                navLinks.classList.toggle('right-6');
+                navLinks.classList.toggle('bg-white');
+                navLinks.classList.toggle('p-4');
+                navLinks.classList.toggle('rounded-lg');
+                navLinks.classList.toggle('shadow-lg');
+            });
+
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
